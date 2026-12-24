@@ -1,0 +1,39 @@
+{
+    "id": "glextend",
+    "title_localized": {
+        "en": "Grievous Lady -nothing is but what is not-"
+    },
+    "artist": "Team Grimoire vs Laur",
+    "bpm": "210",
+    "bpm_base": 210,
+    "set": "fanmake",
+    "purchase": "",
+    "audioPreview": 10546,
+    "audioPreviewEnd": 28728,
+    "side": 1,
+    "bg": "aaa",
+    "date": 1614497160,
+    "version": "1.5",
+    "difficulties": [
+        {
+            "ratingClass": 0,
+            "chartDesigner": "2e19728",
+            "jacketDesigner": "",
+            "rating": 8
+        },
+        {
+            "ratingClass": 1,
+            "chartDesigner": "2e19728",
+            "jacketDesigner": "",
+            "rating": 9,
+            "ratingPlus": true
+        },
+        {
+            "ratingClass": 2,
+            "chartDesigner": "迷路2e19728層",
+            "jacketDesigner": "",
+            "rating": 11,
+            "ratingPlus": true
+        }
+    ]
+}
