@@ -1,0 +1,39 @@
+{
+    "id": "flameod",
+    "title_localized": {
+        "en": "〚隔絶〛 ～Flame of Determination"
+    },
+    "artist": "TERU FOX × Yukino feat. Iris",
+    "bpm": "150",
+    "bpm_base": 150,
+    "set": "fanmake",
+    "purchase": "",
+    "audioPreview": 57600,
+    "audioPreviewEnd": 83000,
+    "side": 0,
+    "bg": "aaa",
+    "date": 3678965432,
+    "version": "1.5",
+    "difficulties": [
+        {
+            "ratingClass": 0,
+            "chartDesigner": "",
+            "jacketDesigner": "",
+            "rating": 0,
+            "hidden_until": "always"
+        },
+        {
+            "ratingClass": 1,
+            "chartDesigner": "",
+            "jacketDesigner": "",
+            "rating": 0,
+            "hidden_until": "always"
+        },
+        {
+            "ratingClass": 2,
+            "chartDesigner": "",
+            "jacketDesigner": "",
+            "rating": 10
+        }
+    ]
+}
