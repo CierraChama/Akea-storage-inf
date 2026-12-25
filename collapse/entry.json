@@ -1,0 +1,39 @@
+{
+    "id": "collapse",
+    "title_localized": {
+        "en": "Collapse"
+    },
+    "artist": "Laur feat. 藍月なくる",
+    "bpm": "155",
+    "bpm_base": 155,
+    "set": "fanmake",
+    "purchase": "",
+    "audioPreview": 202786,
+    "audioPreviewEnd": 236850,
+    "side": 0,
+    "bg": "collapse",
+    "date": 3678965432,
+    "version": "1.5",
+    "difficulties": [
+        {
+            "ratingClass": 0,
+            "chartDesigner": "",
+            "jacketDesigner": "",
+            "rating": 0,
+            "hidden_until": "always"
+        },
+        {
+            "ratingClass": 1,
+            "chartDesigner": "",
+            "jacketDesigner": "",
+            "rating": 0,
+            "hidden_until": "always"
+        },
+        {
+            "ratingClass": 2,
+            "chartDesigner": "",
+            "jacketDesigner": "",
+            "rating": 11
+        }
+    ]
+}
