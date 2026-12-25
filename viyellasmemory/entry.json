@@ -1,0 +1,40 @@
+{
+    "id": "viyellasmemory",
+    "title_localized": {
+        "en": "Viyella's memory"
+    },
+    "artist": "Laur",
+    "bpm": "175",
+    "bpm_base": 175,
+    "set": "fanmake",
+    "purchase": "",
+    "audioPreview": 44494,
+    "audioPreviewEnd": 60878,
+    "side": 0,
+    "bg": "aaa",
+    "date": 3678965432,
+    "version": "1.5",
+    "difficulties": [
+        {
+            "ratingClass": 0,
+            "chartDesigner": "Unknown",
+            "jacketDesigner": "",
+            "rating": 0,
+            "hidden_until": "always"
+        },
+        {
+            "ratingClass": 1,
+            "chartDesigner": "Unknown",
+            "jacketDesigner": "",
+            "rating": 0,
+            "hidden_until": "always"
+        },
+        {
+            "ratingClass": 2,
+            "chartDesigner": "Unknown",
+            "jacketDesigner": "",
+            "rating": 11,
+            "ratingPlus": true
+        }
+    ]
+}
