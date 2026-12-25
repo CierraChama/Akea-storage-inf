@@ -1,0 +1,43 @@
+{
+    "id": "planetariumrevue",
+    "title_localized": {
+        "en": "Planetarium Revue"
+    },
+    "artist": "銀河座",
+    "bpm": "170",
+    "bpm_base": 170,
+    "set": "fanmake",
+    "purchase": "",
+    "audioPreview": 61412,
+    "audioPreviewEnd": 87529,
+    "side": 0,
+    "bg": "planetariumrevue",
+    "date": 3678965432,
+    "version": "1.5",
+    "difficulties": [
+        {
+            "ratingClass": 0,
+            "chartDesigner": "",
+            "jacketDesigner": "",
+            "rating": 2
+        },
+        {
+            "ratingClass": 1,
+            "chartDesigner": "",
+            "jacketDesigner": "",
+            "rating": 4
+        },
+        {
+            "ratingClass": 2,
+            "chartDesigner": "",
+            "jacketDesigner": "",
+            "rating": 7
+        },
+        {
+            "ratingClass": 4,
+            "chartDesigner": "",
+            "jacketDesigner": "",
+            "rating": 8
+        }
+    ]
+}
