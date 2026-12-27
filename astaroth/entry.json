@@ -1,0 +1,39 @@
+{
+    "id": "astaroth",
+    "title_localized": {
+        "en": "Astaroth"
+    },
+    "artist": "Team_Grimoire",
+    "bpm": "210",
+    "bpm_base": 210,
+    "set": "fanmake",
+    "purchase": "",
+    "audioPreview": 10368,
+    "audioPreviewEnd": 52067,
+    "side": 0,
+    "bg": "",
+    "date": 3678965432,
+    "version": "1.5",
+    "difficulties": [
+        {
+            "ratingClass": 0,
+            "chartDesigner": "Unknown",
+            "jacketDesigner": "",
+            "rating": 0,
+            "hidden_until": "always"
+        },
+        {
+            "ratingClass": 1,
+            "chartDesigner": "Unknown",
+            "jacketDesigner": "",
+            "rating": 0,
+            "hidden_until": "always"
+        },
+        {
+            "ratingClass": 2,
+            "chartDesigner": "",
+            "jacketDesigner": "",
+            "rating": 11
+        }
+    ]
+}
