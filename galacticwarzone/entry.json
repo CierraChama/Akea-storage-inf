@@ -1,0 +1,39 @@
+{
+    "id": "galacticwarzone",
+    "title_localized": {
+        "en": "GALACTIC WARZONE"
+    },
+    "artist": "Akira Complex",
+    "bpm": "174",
+    "bpm_base": 174,
+    "set": "fanmake",
+    "purchase": "",
+    "audioPreview": 111638,
+    "audioPreviewEnd": 134975,
+    "side": 0,
+    "bg": "",
+    "date": 3678965432,
+    "version": "1.5",
+    "difficulties": [
+        {
+            "ratingClass": 0,
+            "chartDesigner": "Unknown",
+            "jacketDesigner": "",
+            "rating": 0,
+            "hidden_until": "always"
+        },
+        {
+            "ratingClass": 1,
+            "chartDesigner": "Unknown",
+            "jacketDesigner": "",
+            "rating": 0,
+            "hidden_until": "always"
+        },
+        {
+            "ratingClass": 2,
+            "chartDesigner": "",
+            "jacketDesigner": "",
+            "rating": 11
+        }
+    ]
+}
