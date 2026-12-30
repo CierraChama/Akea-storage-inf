@@ -1,0 +1,40 @@
+{
+    "id": "abyssalduality",
+    "title_localized": {
+        "en": "Abyssalduality"
+    },
+    "artist": "Ashrount vs. dddice",
+    "bpm": "220",
+    "bpm_base": 220,
+    "set": "fanmake",
+    "purchase": "",
+    "audioPreview": 0,
+    "audioPreviewEnd": 5000,
+    "side": 0,
+    "bg": "abyssalduality",
+    "date": 3678965432,
+    "version": "1.5",
+    "difficulties": [
+        {
+            "ratingClass": 0,
+            "chartDesigner": "Unknown",
+            "jacketDesigner": "",
+            "rating": 0,
+            "hidden_until": "always"
+        },
+        {
+            "ratingClass": 1,
+            "chartDesigner": "Unknown",
+            "jacketDesigner": "",
+            "rating": 0,
+            "hidden_until": "always"
+        },
+        {
+            "ratingClass": 2,
+            "chartDesigner": "Unknown",
+            "jacketDesigner": "",
+            "rating": 11,
+            "ratingPlus": true
+        }
+    ]
+}
